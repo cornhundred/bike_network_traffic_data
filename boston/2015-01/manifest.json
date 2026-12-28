@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "city": "boston",
+  "year": 2015,
+  "month": 1,
+  "generated_at": "2026-12-28T22:25:04+00:00",
+  "compression": "zstd",
+  "files": {
+    "routes.parquet": {
+      "rows": 728,
+      "bytes": 41291
+    },
+    "rides.parquet": {
+      "rows": 7698,
+      "bytes": 94975
+    },
+    "edges.parquet": {
+      "rows": 4564,
+      "bytes": 188848
+    },
+    "hotspots.parquet": {
+      "rows": 4290,
+      "bytes": 74946
+    },
+    "streets.parquet": {
+      "rows": 1745,
+      "bytes": 269035
+    },
+    "stations.parquet": {
+      "rows": 58,
+      "bytes": 3873
+    },
+    "candidates.parquet": {
+      "bytes": 4743,
+      "rows": 4
+    }
+  },
+  "n_routes": 728,
+  "n_rides": 7698,
+  "t0": 1420070400,
+  "hours": 744,
+  "stations": [
+    "18 Dorrance Warehouse",
+    "359 Broadway - Broadway at Fayette Street",
+    "Alewife Station at Russell Field",
+    "Ames St at Main St",
+    "Aquarium Station - 200 Atlantic Ave.",
+    "Back Bay / South End Station",
+    "Binney St / Sixth St",
+    "Boston Public Library - 700 Boylston St.",
+    "Boylston St / Washington St",
+    "Boylston St. at Arlington St.",
+    "Cambridge Main Library at Broadway / Trowbridge St",
+    "Cambridge St - at Columbia St / Webster Ave",
+    "Cambridge St. at Joy St.",
+    "CambridgeSide Galleria - CambridgeSide PL at Land Blvd",
+    "Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St",
+    "Central Square at Mass Ave / Essex St",
+    "Charlestown - Warren St at Chelsea St",
+    "Chinatown Gate Plaza - Surface Rd. at Beach St.",
+    "Christian Science Plaza",
+    "Danehy Park",
+    "EF - North Point Park",
+    "HMS / HSPH - Ave. Louis Pasteur at Longwood Ave.",
+    "Harvard Kennedy School at Bennett St / Eliot St",
+    "Harvard Law School at Mass Ave / Jarvis St",
+    "Harvard Real Estate - Brighton Mills - 370 Western Ave",
+    "Harvard Square at Brattle St / Eliot St",
+    "Harvard Square at Mass Ave/ Dunster",
+    "Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St",
+    "Harvard University Gund Hall at Quincy St / Kirkland S",
+    "Harvard University Housing - 111 Western Ave. at Soldiers Field Park ",
+    "Harvard University Housing - 115 Putnam Ave at Peabody Terrace",
+    "Harvard University Radcliffe Quadrangle at Shepard St / Garden St",
+    "Harvard University River Houses at DeWolfe St / Cowperthwaite St",
+    "Harvard University Transportation Services - 175 North Harvard St",
+    "Inman Square at Vellucci Plaza / Hampshire St",
+    "Innovation Lab - 125 Western Ave. at Batten Way",
+    "Kendall Street",
+    "Kenmore Sq / Comm Ave",
+    "Lafayette Square at Mass Ave / Main St / Columbia St",
+    "Landmark Centre",
+    "Lechmere Station at Cambridge St / First St",
+    "Linear Park - Mass. Ave. at Cameron Ave. ",
+    "Longwood Ave / Binney St",
+    "Lower Cambridgeport at Magazine St/Riverside Rd",
+    "MIT Stata Center at Vassar St / Main St",
+    "MIT at Mass Ave / Amherst St",
+    "Mayor Martin J Walsh - 28 State St",
+    "One Broadway / Kendall Sq at Main St / 3rd St",
+    "One Kendall Square at Hampshire St / Portland St",
+    "Porter Square Station",
+    "Prudential Center / Belvidere",
+    "Rindge Avenue - O'Neill Library",
+    "Spaulding Rehabilitation Hospital - Charlestown Navy Yard",
+    "TD Garden - Causeway at Portal Park #1",
+    "TD Garden - Causeway at Portal Park #2",
+    "Tremont St / West St",
+    "Tremont St. at Berkeley St.",
+    "Washington St. at Lenox St."
+  ],
+  "route_row_group_size": 5000,
+  "day_aligned_row_groups": true
+}
