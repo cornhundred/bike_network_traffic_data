@@ -1,0 +1,1312 @@
+[
+ {
+  "name": "Greenpoint",
+  "lat": 40.7295,
+  "lng": -73.94952
+ },
+ {
+  "name": "Williamsburg",
+  "lat": 40.71491,
+  "lng": -73.95862
+ },
+ {
+  "name": "South Williamsburg",
+  "lat": 40.70324,
+  "lng": -73.95666
+ },
+ {
+  "name": "East Williamsburg",
+  "lat": 40.7133,
+  "lng": -73.93649
+ },
+ {
+  "name": "Brooklyn Heights",
+  "lat": 40.69547,
+  "lng": -73.99483
+ },
+ {
+  "name": "Downtown Brooklyn-DUMBO-Boerum Hill",
+  "lat": 40.6949,
+  "lng": -73.98583
+ },
+ {
+  "name": "Fort Greene",
+  "lat": 40.69117,
+  "lng": -73.97436
+ },
+ {
+  "name": "Clinton Hill",
+  "lat": 40.689,
+  "lng": -73.96446
+ },
+ {
+  "name": "Brooklyn Navy Yard",
+  "lat": 40.70126,
+  "lng": -73.97166
+ },
+ {
+  "name": "Bedford-Stuyvesant (West)",
+  "lat": 40.68896,
+  "lng": -73.951
+ },
+ {
+  "name": "Bedford-Stuyvesant (East)",
+  "lat": 40.68662,
+  "lng": -73.93179
+ },
+ {
+  "name": "Bushwick (West)",
+  "lat": 40.701,
+  "lng": -73.92527
+ },
+ {
+  "name": "Bushwick (East)",
+  "lat": 40.69124,
+  "lng": -73.91297
+ },
+ {
+  "name": "The Evergreens Cemetery",
+  "lat": 40.68439,
+  "lng": -73.90127
+ },
+ {
+  "name": "Cypress Hills",
+  "lat": 40.68253,
+  "lng": -73.88206
+ },
+ {
+  "name": "East New York (North)",
+  "lat": 40.67248,
+  "lng": -73.88948
+ },
+ {
+  "name": "East New York-New Lots",
+  "lat": 40.65973,
+  "lng": -73.88804
+ },
+ {
+  "name": "Spring Creek-Starrett City",
+  "lat": 40.65101,
+  "lng": -73.87638
+ },
+ {
+  "name": "East New York-City Line",
+  "lat": 40.67054,
+  "lng": -73.8661
+ },
+ {
+  "name": "Highland Park-Cypress Hills Cemeteries (South)",
+  "lat": 40.68949,
+  "lng": -73.8777
+ },
+ {
+  "name": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
+  "lat": 40.67812,
+  "lng": -74.00007
+ },
+ {
+  "name": "Park Slope",
+  "lat": 40.67183,
+  "lng": -73.97976
+ },
+ {
+  "name": "Windsor Terrace-South Slope",
+  "lat": 40.65604,
+  "lng": -73.98003
+ },
+ {
+  "name": "Sunset Park (West)",
+  "lat": 40.65347,
+  "lng": -74.01011
+ },
+ {
+  "name": "Sunset Park (Central)",
+  "lat": 40.64239,
+  "lng": -74.00788
+ },
+ {
+  "name": "Green-Wood Cemetery",
+  "lat": 40.65214,
+  "lng": -73.99024
+ },
+ {
+  "name": "Prospect Heights",
+  "lat": 40.6776,
+  "lng": -73.96757
+ },
+ {
+  "name": "Crown Heights (North)",
+  "lat": 40.67386,
+  "lng": -73.9419
+ },
+ {
+  "name": "Lincoln Terrace Park",
+  "lat": 40.66686,
+  "lng": -73.92682
+ },
+ {
+  "name": "Crown Heights (South)",
+  "lat": 40.66675,
+  "lng": -73.94601
+ },
+ {
+  "name": "Prospect Lefferts Gardens-Wingate",
+  "lat": 40.65976,
+  "lng": -73.94796
+ },
+ {
+  "name": "Bay Ridge",
+  "lat": 40.62667,
+  "lng": -74.02993
+ },
+ {
+  "name": "Dyker Heights",
+  "lat": 40.62396,
+  "lng": -74.01085
+ },
+ {
+  "name": "Fort Hamilton",
+  "lat": 40.60815,
+  "lng": -74.02775
+ },
+ {
+  "name": "Dyker Beach Park",
+  "lat": 40.61115,
+  "lng": -74.01893
+ },
+ {
+  "name": "Bensonhurst",
+  "lat": 40.61326,
+  "lng": -73.99327
+ },
+ {
+  "name": "Bath Beach",
+  "lat": 40.60426,
+  "lng": -74.00748
+ },
+ {
+  "name": "Gravesend (West)",
+  "lat": 40.59929,
+  "lng": -73.98573
+ },
+ {
+  "name": "Sunset Park (East)-Borough Park (West)",
+  "lat": 40.64083,
+  "lng": -73.99939
+ },
+ {
+  "name": "Borough Park",
+  "lat": 40.63294,
+  "lng": -73.98954
+ },
+ {
+  "name": "Kensington",
+  "lat": 40.64114,
+  "lng": -73.97605
+ },
+ {
+  "name": "Mapleton-Midwood (West)",
+  "lat": 40.61932,
+  "lng": -73.97332
+ },
+ {
+  "name": "Gravesend (South)",
+  "lat": 40.58798,
+  "lng": -73.97796
+ },
+ {
+  "name": "Coney Island-Sea Gate",
+  "lat": 40.57697,
+  "lng": -73.98797
+ },
+ {
+  "name": "Brighton Beach",
+  "lat": 40.57908,
+  "lng": -73.96069
+ },
+ {
+  "name": "Calvert Vaux Park",
+  "lat": 40.58435,
+  "lng": -73.99409
+ },
+ {
+  "name": "Flatbush",
+  "lat": 40.64067,
+  "lng": -73.95639
+ },
+ {
+  "name": "Flatbush (West)-Ditmas Park-Parkville",
+  "lat": 40.63653,
+  "lng": -73.96619
+ },
+ {
+  "name": "Midwood",
+  "lat": 40.62037,
+  "lng": -73.95559
+ },
+ {
+  "name": "Gravesend (East)-Homecrest",
+  "lat": 40.59908,
+  "lng": -73.96587
+ },
+ {
+  "name": "Madison",
+  "lat": 40.60491,
+  "lng": -73.94814
+ },
+ {
+  "name": "Sheepshead Bay-Manhattan Beach-Gerritsen Beach",
+  "lat": 40.5883,
+  "lng": -73.9415
+ },
+ {
+  "name": "Ocean Hill",
+  "lat": 40.67664,
+  "lng": -73.91365
+ },
+ {
+  "name": "Brownsville",
+  "lat": 40.66405,
+  "lng": -73.90952
+ },
+ {
+  "name": "East Flatbush-Erasmus",
+  "lat": 40.64855,
+  "lng": -73.95014
+ },
+ {
+  "name": "East Flatbush-Farragut",
+  "lat": 40.63915,
+  "lng": -73.93764
+ },
+ {
+  "name": "East Flatbush-Rugby",
+  "lat": 40.65155,
+  "lng": -73.92975
+ },
+ {
+  "name": "East Flatbush-Remsen Village",
+  "lat": 40.65622,
+  "lng": -73.91917
+ },
+ {
+  "name": "Holy Cross Cemetery",
+  "lat": 40.64698,
+  "lng": -73.93825
+ },
+ {
+  "name": "Flatlands",
+  "lat": 40.62627,
+  "lng": -73.9301
+ },
+ {
+  "name": "Marine Park-Mill Basin-Bergen Beach",
+  "lat": 40.61498,
+  "lng": -73.91854
+ },
+ {
+  "name": "Canarsie",
+  "lat": 40.63935,
+  "lng": -73.90146
+ },
+ {
+  "name": "Marine Park-Plumb Island",
+  "lat": 40.59521,
+  "lng": -73.91565
+ },
+ {
+  "name": "McGuire Fields",
+  "lat": 40.61238,
+  "lng": -73.89696
+ },
+ {
+  "name": "Canarsie Park & Pier",
+  "lat": 40.63003,
+  "lng": -73.88931
+ },
+ {
+  "name": "Prospect Park",
+  "lat": 40.6616,
+  "lng": -73.96892
+ },
+ {
+  "name": "Barren Island-Floyd Bennett Field",
+  "lat": 40.59319,
+  "lng": -73.89185
+ },
+ {
+  "name": "Jamaica Bay (West)",
+  "lat": 40.60916,
+  "lng": -73.84255
+ },
+ {
+  "name": "Shirley Chisholm State Park",
+  "lat": 40.64032,
+  "lng": -73.8738
+ },
+ {
+  "name": "Mott Haven-Port Morris",
+  "lat": 40.80752,
+  "lng": -73.91724
+ },
+ {
+  "name": "Melrose",
+  "lat": 40.81826,
+  "lng": -73.91285
+ },
+ {
+  "name": "Hunts Point",
+  "lat": 40.81086,
+  "lng": -73.88498
+ },
+ {
+  "name": "Longwood",
+  "lat": 40.82097,
+  "lng": -73.89656
+ },
+ {
+  "name": "North & South Brother Islands",
+  "lat": 40.80016,
+  "lng": -73.90908
+ },
+ {
+  "name": "Morrisania",
+  "lat": 40.82729,
+  "lng": -73.90474
+ },
+ {
+  "name": "Claremont Village-Claremont (East)",
+  "lat": 40.83758,
+  "lng": -73.90354
+ },
+ {
+  "name": "Crotona Park East",
+  "lat": 40.83214,
+  "lng": -73.8887
+ },
+ {
+  "name": "Crotona Park",
+  "lat": 40.83855,
+  "lng": -73.89499
+ },
+ {
+  "name": "Concourse-Concourse Village",
+  "lat": 40.82675,
+  "lng": -73.92172
+ },
+ {
+  "name": "Highbridge",
+  "lat": 40.83686,
+  "lng": -73.92776
+ },
+ {
+  "name": "Mount Eden-Claremont (West)",
+  "lat": 40.84048,
+  "lng": -73.91443
+ },
+ {
+  "name": "Yankee Stadium-Macombs Dam Park",
+  "lat": 40.82998,
+  "lng": -73.92639
+ },
+ {
+  "name": "Claremont Park",
+  "lat": 40.84043,
+  "lng": -73.9075
+ },
+ {
+  "name": "University Heights (South)-Morris Heights",
+  "lat": 40.85185,
+  "lng": -73.91612
+ },
+ {
+  "name": "Mount Hope",
+  "lat": 40.84987,
+  "lng": -73.90442
+ },
+ {
+  "name": "Fordham Heights",
+  "lat": 40.85873,
+  "lng": -73.89913
+ },
+ {
+  "name": "West Farms",
+  "lat": 40.84126,
+  "lng": -73.87863
+ },
+ {
+  "name": "Tremont",
+  "lat": 40.84692,
+  "lng": -73.89176
+ },
+ {
+  "name": "Belmont",
+  "lat": 40.85761,
+  "lng": -73.88705
+ },
+ {
+  "name": "University Heights (North)-Fordham",
+  "lat": 40.86457,
+  "lng": -73.90475
+ },
+ {
+  "name": "Bedford Park",
+  "lat": 40.87356,
+  "lng": -73.89079
+ },
+ {
+  "name": "Norwood",
+  "lat": 40.87714,
+  "lng": -73.87902
+ },
+ {
+  "name": "Kingsbridge Heights-Van Cortlandt Village",
+  "lat": 40.87768,
+  "lng": -73.89908
+ },
+ {
+  "name": "Kingsbridge-Marble Hill",
+  "lat": 40.88084,
+  "lng": -73.90573
+ },
+ {
+  "name": "Riverdale-Spuyten Duyvil",
+  "lat": 40.89572,
+  "lng": -73.90879
+ },
+ {
+  "name": "Soundview-Bruckner-Bronx River",
+  "lat": 40.82961,
+  "lng": -73.87322
+ },
+ {
+  "name": "Soundview-Clason Point",
+  "lat": 40.81611,
+  "lng": -73.8591
+ },
+ {
+  "name": "Castle Hill-Unionport",
+  "lat": 40.82474,
+  "lng": -73.85046
+ },
+ {
+  "name": "Parkchester",
+  "lat": 40.83775,
+  "lng": -73.85799
+ },
+ {
+  "name": "Soundview Park",
+  "lat": 40.81644,
+  "lng": -73.87125
+ },
+ {
+  "name": "Westchester Square",
+  "lat": 40.83769,
+  "lng": -73.84594
+ },
+ {
+  "name": "Throgs Neck-Schuylerville",
+  "lat": 40.82553,
+  "lng": -73.8206
+ },
+ {
+  "name": "Pelham Bay-Country Club-City Island",
+  "lat": 40.84694,
+  "lng": -73.78666
+ },
+ {
+  "name": "Co-op City",
+  "lat": 40.87231,
+  "lng": -73.82627
+ },
+ {
+  "name": "Hart Island",
+  "lat": 40.85381,
+  "lng": -73.76999
+ },
+ {
+  "name": "Ferry Point Park-St. Raymond Cemetery",
+  "lat": 40.81662,
+  "lng": -73.83258
+ },
+ {
+  "name": "Pelham Parkway-Van Nest",
+  "lat": 40.8479,
+  "lng": -73.86497
+ },
+ {
+  "name": "Morris Park",
+  "lat": 40.85179,
+  "lng": -73.85169
+ },
+ {
+  "name": "Pelham Gardens",
+  "lat": 40.86425,
+  "lng": -73.84669
+ },
+ {
+  "name": "Allerton",
+  "lat": 40.86401,
+  "lng": -73.8642
+ },
+ {
+  "name": "Hutchinson Metro Center",
+  "lat": 40.84948,
+  "lng": -73.83872
+ },
+ {
+  "name": "Williamsbridge-Olinville",
+  "lat": 40.88102,
+  "lng": -73.86072
+ },
+ {
+  "name": "Eastchester-Edenwald-Baychester",
+  "lat": 40.88154,
+  "lng": -73.83657
+ },
+ {
+  "name": "Wakefield-Woodlawn",
+  "lat": 40.89797,
+  "lng": -73.85397
+ },
+ {
+  "name": "Woodlawn Cemetery",
+  "lat": 40.88954,
+  "lng": -73.87258
+ },
+ {
+  "name": "Van Cortlandt Park",
+  "lat": 40.89705,
+  "lng": -73.88663
+ },
+ {
+  "name": "Bronx Park",
+  "lat": 40.85783,
+  "lng": -73.8755
+ },
+ {
+  "name": "Pelham Bay Park",
+  "lat": 40.86838,
+  "lng": -73.80799
+ },
+ {
+  "name": "Financial District-Battery Park City",
+  "lat": 40.7086,
+  "lng": -74.01087
+ },
+ {
+  "name": "Tribeca-Civic Center",
+  "lat": 40.71731,
+  "lng": -74.00723
+ },
+ {
+  "name": "The Battery-Governors Island-Ellis Island-Liberty Island",
+  "lat": 40.68879,
+  "lng": -74.01908
+ },
+ {
+  "name": "SoHo-Little Italy-Hudson Square",
+  "lat": 40.72354,
+  "lng": -74.00172
+ },
+ {
+  "name": "Greenwich Village",
+  "lat": 40.73068,
+  "lng": -73.99568
+ },
+ {
+  "name": "West Village",
+  "lat": 40.73484,
+  "lng": -74.00591
+ },
+ {
+  "name": "Chinatown-Two Bridges",
+  "lat": 40.71286,
+  "lng": -73.99366
+ },
+ {
+  "name": "Lower East Side",
+  "lat": 40.71697,
+  "lng": -73.98383
+ },
+ {
+  "name": "East Village",
+  "lat": 40.72597,
+  "lng": -73.98213
+ },
+ {
+  "name": "Chelsea-Hudson Yards",
+  "lat": 40.74938,
+  "lng": -74.00115
+ },
+ {
+  "name": "Hell's Kitchen",
+  "lat": 40.76417,
+  "lng": -73.9924
+ },
+ {
+  "name": "Midtown South-Flatiron-Union Square",
+  "lat": 40.74404,
+  "lng": -73.98975
+ },
+ {
+  "name": "Midtown-Times Square",
+  "lat": 40.7578,
+  "lng": -73.98161
+ },
+ {
+  "name": "Stuyvesant Town-Peter Cooper Village",
+  "lat": 40.73182,
+  "lng": -73.9766
+ },
+ {
+  "name": "Gramercy",
+  "lat": 40.73682,
+  "lng": -73.98405
+ },
+ {
+  "name": "Murray Hill-Kips Bay",
+  "lat": 40.74427,
+  "lng": -73.97597
+ },
+ {
+  "name": "East Midtown-Turtle Bay",
+  "lat": 40.75613,
+  "lng": -73.9685
+ },
+ {
+  "name": "United Nations",
+  "lat": 40.75037,
+  "lng": -73.96734
+ },
+ {
+  "name": "Upper West Side-Lincoln Square",
+  "lat": 40.77485,
+  "lng": -73.98469
+ },
+ {
+  "name": "Upper West Side (Central)",
+  "lat": 40.7877,
+  "lng": -73.97593
+ },
+ {
+  "name": "Upper West Side-Manhattan Valley",
+  "lat": 40.79925,
+  "lng": -73.96731
+ },
+ {
+  "name": "Upper East Side-Lenox Hill-Roosevelt Island",
+  "lat": 40.76192,
+  "lng": -73.94993
+ },
+ {
+  "name": "Upper East Side-Carnegie Hill",
+  "lat": 40.77473,
+  "lng": -73.96117
+ },
+ {
+  "name": "Upper East Side-Yorkville",
+  "lat": 40.7773,
+  "lng": -73.94877
+ },
+ {
+  "name": "Morningside Heights",
+  "lat": 40.80946,
+  "lng": -73.96176
+ },
+ {
+  "name": "Manhattanville-West Harlem",
+  "lat": 40.81802,
+  "lng": -73.95382
+ },
+ {
+  "name": "Hamilton Heights-Sugar Hill",
+  "lat": 40.82702,
+  "lng": -73.94847
+ },
+ {
+  "name": "Harlem (South)",
+  "lat": 40.80433,
+  "lng": -73.9513
+ },
+ {
+  "name": "Harlem (North)",
+  "lat": 40.81893,
+  "lng": -73.94091
+ },
+ {
+  "name": "East Harlem (South)",
+  "lat": 40.79001,
+  "lng": -73.94575
+ },
+ {
+  "name": "East Harlem (North)",
+  "lat": 40.80161,
+  "lng": -73.93744
+ },
+ {
+  "name": "Randall's Island",
+  "lat": 40.791,
+  "lng": -73.9246
+ },
+ {
+  "name": "Washington Heights (South)",
+  "lat": 40.8409,
+  "lng": -73.94154
+ },
+ {
+  "name": "Washington Heights (North)",
+  "lat": 40.85647,
+  "lng": -73.93345
+ },
+ {
+  "name": "Inwood",
+  "lat": 40.86605,
+  "lng": -73.91932
+ },
+ {
+  "name": "Highbridge Park",
+  "lat": 40.8466,
+  "lng": -73.93023
+ },
+ {
+  "name": "Inwood Hill Park",
+  "lat": 40.87238,
+  "lng": -73.92434
+ },
+ {
+  "name": "Central Park",
+  "lat": 40.78247,
+  "lng": -73.96556
+ },
+ {
+  "name": "Astoria (North)-Ditmars-Steinway",
+  "lat": 40.77741,
+  "lng": -73.90526
+ },
+ {
+  "name": "Old Astoria-Hallets Point",
+  "lat": 40.77209,
+  "lng": -73.93142
+ },
+ {
+  "name": "Astoria (Central)",
+  "lat": 40.76428,
+  "lng": -73.92306
+ },
+ {
+  "name": "Astoria (East)-Woodside (North)",
+  "lat": 40.75956,
+  "lng": -73.91031
+ },
+ {
+  "name": "Queensbridge-Ravenswood-Dutch Kills",
+  "lat": 40.75832,
+  "lng": -73.93793
+ },
+ {
+  "name": "Rikers Island",
+  "lat": 40.79113,
+  "lng": -73.88266
+ },
+ {
+  "name": "Sunnyside Yards (North)",
+  "lat": 40.75191,
+  "lng": -73.91998
+ },
+ {
+  "name": "St. Michael's Cemetery",
+  "lat": 40.76399,
+  "lng": -73.8994
+ },
+ {
+  "name": "Astoria Park",
+  "lat": 40.77856,
+  "lng": -73.92308
+ },
+ {
+  "name": "Long Island City-Hunters Point",
+  "lat": 40.74538,
+  "lng": -73.94891
+ },
+ {
+  "name": "Sunnyside",
+  "lat": 40.73842,
+  "lng": -73.92644
+ },
+ {
+  "name": "Woodside",
+  "lat": 40.7431,
+  "lng": -73.90141
+ },
+ {
+  "name": "Sunnyside Yards (South)",
+  "lat": 40.74867,
+  "lng": -73.92818
+ },
+ {
+  "name": "Calvary & Mount Zion Cemeteries",
+  "lat": 40.7343,
+  "lng": -73.91137
+ },
+ {
+  "name": "Jackson Heights",
+  "lat": 40.75552,
+  "lng": -73.88634
+ },
+ {
+  "name": "East Elmhurst",
+  "lat": 40.76408,
+  "lng": -73.8722
+ },
+ {
+  "name": "North Corona",
+  "lat": 40.75405,
+  "lng": -73.86285
+ },
+ {
+  "name": "Elmhurst",
+  "lat": 40.7394,
+  "lng": -73.87911
+ },
+ {
+  "name": "Corona",
+  "lat": 40.74324,
+  "lng": -73.85928
+ },
+ {
+  "name": "Maspeth",
+  "lat": 40.72306,
+  "lng": -73.90512
+ },
+ {
+  "name": "Ridgewood",
+  "lat": 40.70567,
+  "lng": -73.90369
+ },
+ {
+  "name": "Glendale",
+  "lat": 40.70354,
+  "lng": -73.87574
+ },
+ {
+  "name": "Middle Village",
+  "lat": 40.71922,
+  "lng": -73.87813
+ },
+ {
+  "name": "Mount Olivet & All Faiths Cemeteries",
+  "lat": 40.71724,
+  "lng": -73.89398
+ },
+ {
+  "name": "Middle Village Cemetery",
+  "lat": 40.70932,
+  "lng": -73.88342
+ },
+ {
+  "name": "St. John Cemetery",
+  "lat": 40.71475,
+  "lng": -73.86663
+ },
+ {
+  "name": "Highland Park-Cypress Hills Cemeteries (North)",
+  "lat": 40.69309,
+  "lng": -73.8855
+ },
+ {
+  "name": "Rego Park",
+  "lat": 40.72624,
+  "lng": -73.86342
+ },
+ {
+  "name": "Forest Hills",
+  "lat": 40.72145,
+  "lng": -73.84768
+ },
+ {
+  "name": "College Point",
+  "lat": 40.7826,
+  "lng": -73.83988
+ },
+ {
+  "name": "Whitestone-Beechhurst",
+  "lat": 40.78838,
+  "lng": -73.81089
+ },
+ {
+  "name": "Bay Terrace-Clearview",
+  "lat": 40.78186,
+  "lng": -73.78758
+ },
+ {
+  "name": "Murray Hill-Broadway Flushing",
+  "lat": 40.76887,
+  "lng": -73.81077
+ },
+ {
+  "name": "East Flushing",
+  "lat": 40.7538,
+  "lng": -73.80807
+ },
+ {
+  "name": "Queensboro Hill",
+  "lat": 40.7431,
+  "lng": -73.81968
+ },
+ {
+  "name": "Flushing-Willets Point",
+  "lat": 40.76021,
+  "lng": -73.83158
+ },
+ {
+  "name": "Fort Totten",
+  "lat": 40.79161,
+  "lng": -73.77671
+ },
+ {
+  "name": "Kissena Park",
+  "lat": 40.74532,
+  "lng": -73.80488
+ },
+ {
+  "name": "Kew Gardens Hills",
+  "lat": 40.72665,
+  "lng": -73.81979
+ },
+ {
+  "name": "Pomonok-Electchester-Hillcrest",
+  "lat": 40.72707,
+  "lng": -73.80342
+ },
+ {
+  "name": "Fresh Meadows-Utopia",
+  "lat": 40.73493,
+  "lng": -73.78624
+ },
+ {
+  "name": "Jamaica Estates-Holliswood",
+  "lat": 40.72073,
+  "lng": -73.77761
+ },
+ {
+  "name": "Jamaica Hills-Briarwood",
+  "lat": 40.71189,
+  "lng": -73.80886
+ },
+ {
+  "name": "Mount Hebron & Cedar Grove Cemeteries",
+  "lat": 40.73641,
+  "lng": -73.83136
+ },
+ {
+  "name": "Cunningham Park",
+  "lat": 40.73394,
+  "lng": -73.76881
+ },
+ {
+  "name": "Kew Gardens",
+  "lat": 40.70803,
+  "lng": -73.82876
+ },
+ {
+  "name": "Richmond Hill",
+  "lat": 40.69748,
+  "lng": -73.83277
+ },
+ {
+  "name": "South Richmond Hill",
+  "lat": 40.69133,
+  "lng": -73.82487
+ },
+ {
+  "name": "Ozone Park (North)",
+  "lat": 40.68456,
+  "lng": -73.84937
+ },
+ {
+  "name": "Woodhaven",
+  "lat": 40.69148,
+  "lng": -73.85741
+ },
+ {
+  "name": "South Ozone Park",
+  "lat": 40.6762,
+  "lng": -73.81952
+ },
+ {
+  "name": "Ozone Park",
+  "lat": 40.67557,
+  "lng": -73.84701
+ },
+ {
+  "name": "Howard Beach-Lindenwood",
+  "lat": 40.66004,
+  "lng": -73.84404
+ },
+ {
+  "name": "Spring Creek Park",
+  "lat": 40.64979,
+  "lng": -73.84855
+ },
+ {
+  "name": "Auburndale",
+  "lat": 40.75526,
+  "lng": -73.786
+ },
+ {
+  "name": "Bayside",
+  "lat": 40.76176,
+  "lng": -73.7676
+ },
+ {
+  "name": "Douglaston-Little Neck",
+  "lat": 40.76367,
+  "lng": -73.73688
+ },
+ {
+  "name": "Oakland Gardens-Hollis Hills",
+  "lat": 40.73931,
+  "lng": -73.75458
+ },
+ {
+  "name": "Alley Pond Park",
+  "lat": 40.75222,
+  "lng": -73.74555
+ },
+ {
+  "name": "Jamaica",
+  "lat": 40.70402,
+  "lng": -73.79558
+ },
+ {
+  "name": "South Jamaica",
+  "lat": 40.69431,
+  "lng": -73.79173
+ },
+ {
+  "name": "Baisley Park",
+  "lat": 40.67953,
+  "lng": -73.78991
+ },
+ {
+  "name": "Springfield Gardens (North)-Rochdale Village",
+  "lat": 40.67333,
+  "lng": -73.77205
+ },
+ {
+  "name": "St. Albans",
+  "lat": 40.69324,
+  "lng": -73.76222
+ },
+ {
+  "name": "Hollis",
+  "lat": 40.71186,
+  "lng": -73.76211
+ },
+ {
+  "name": "Glen Oaks-Floral Park-New Hyde Park",
+  "lat": 40.74595,
+  "lng": -73.71096
+ },
+ {
+  "name": "Bellerose",
+  "lat": 40.73549,
+  "lng": -73.72669
+ },
+ {
+  "name": "Queens Village",
+  "lat": 40.71608,
+  "lng": -73.74175
+ },
+ {
+  "name": "Cambria Heights",
+  "lat": 40.69434,
+  "lng": -73.73555
+ },
+ {
+  "name": "Laurelton",
+  "lat": 40.67591,
+  "lng": -73.7445
+ },
+ {
+  "name": "Springfield Gardens (South)-Brookville",
+  "lat": 40.66017,
+  "lng": -73.76148
+ },
+ {
+  "name": "Rosedale",
+  "lat": 40.65905,
+  "lng": -73.73566
+ },
+ {
+  "name": "Montefiore Cemetery",
+  "lat": 40.6858,
+  "lng": -73.74204
+ },
+ {
+  "name": "Far Rockaway-Bayswater",
+  "lat": 40.6017,
+  "lng": -73.75655
+ },
+ {
+  "name": "Rockaway Beach-Arverne-Edgemere",
+  "lat": 40.59157,
+  "lng": -73.79631
+ },
+ {
+  "name": "Breezy Point-Belle Harbor-Rockaway Park-Broad Channel",
+  "lat": 40.60364,
+  "lng": -73.82198
+ },
+ {
+  "name": "Rockaway Community Park",
+  "lat": 40.60338,
+  "lng": -73.78052
+ },
+ {
+  "name": "LaGuardia Airport",
+  "lat": 40.77441,
+  "lng": -73.87326
+ },
+ {
+  "name": "Flushing Meadows-Corona Park",
+  "lat": 40.74055,
+  "lng": -73.84077
+ },
+ {
+  "name": "Forest Park",
+  "lat": 40.70208,
+  "lng": -73.85346
+ },
+ {
+  "name": "John F. Kennedy International Airport",
+  "lat": 40.64697,
+  "lng": -73.78657
+ },
+ {
+  "name": "Jamaica Bay (East)",
+  "lat": 40.60678,
+  "lng": -73.82694
+ },
+ {
+  "name": "Jacob Riis Park-Fort Tilden-Breezy Point Tip",
+  "lat": 40.55858,
+  "lng": -73.90412
+ },
+ {
+  "name": "St. George-New Brighton",
+  "lat": 40.64219,
+  "lng": -74.08553
+ },
+ {
+  "name": "Tompkinsville-Stapleton-Clifton-Fox Hills",
+  "lat": 40.6261,
+  "lng": -74.07884
+ },
+ {
+  "name": "Rosebank-Shore Acres-Park Hill",
+  "lat": 40.61169,
+  "lng": -74.07277
+ },
+ {
+  "name": "West New Brighton-Silver Lake-Grymes Hill",
+  "lat": 40.62807,
+  "lng": -74.10131
+ },
+ {
+  "name": "Westerleigh-Castleton Corners",
+  "lat": 40.617,
+  "lng": -74.1288
+ },
+ {
+  "name": "Port Richmond",
+  "lat": 40.63383,
+  "lng": -74.13318
+ },
+ {
+  "name": "Mariner's Harbor-Arlington-Graniteville",
+  "lat": 40.63124,
+  "lng": -74.16743
+ },
+ {
+  "name": "Snug Harbor",
+  "lat": 40.64259,
+  "lng": -74.10327
+ },
+ {
+  "name": "Grasmere-Arrochar-South Beach-Dongan Hills",
+  "lat": 40.59354,
+  "lng": -74.08127
+ },
+ {
+  "name": "New Dorp-Midland Beach",
+  "lat": 40.57431,
+  "lng": -74.10159
+ },
+ {
+  "name": "Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights",
+  "lat": 40.58965,
+  "lng": -74.12827
+ },
+ {
+  "name": "New Springville-Willowbrook-Bulls Head-Travis",
+  "lat": 40.60372,
+  "lng": -74.17545
+ },
+ {
+  "name": "Freshkills Park (North)",
+  "lat": 40.58285,
+  "lng": -74.17854
+ },
+ {
+  "name": "Oakwood-Richmondtown",
+  "lat": 40.562,
+  "lng": -74.12259
+ },
+ {
+  "name": "Great Kills-Eltingville",
+  "lat": 40.55025,
+  "lng": -74.15497
+ },
+ {
+  "name": "Arden Heights-Rossville",
+  "lat": 40.55264,
+  "lng": -74.1969
+ },
+ {
+  "name": "Annadale-Huguenot-Prince's Bay-Woodrow",
+  "lat": 40.52839,
+  "lng": -74.19804
+ },
+ {
+  "name": "Tottenville-Charleston",
+  "lat": 40.52465,
+  "lng": -74.23548
+ },
+ {
+  "name": "Freshkills Park (South)",
+  "lat": 40.56807,
+  "lng": -74.1976
+ },
+ {
+  "name": "Fort Wadsworth",
+  "lat": 40.60152,
+  "lng": -74.05853
+ },
+ {
+  "name": "Hoffman & Swinburne Islands",
+  "lat": 40.56592,
+  "lng": -74.05008
+ },
+ {
+  "name": "Miller Field",
+  "lat": 40.56873,
+  "lng": -74.0973
+ },
+ {
+  "name": "Great Kills Park",
+  "lat": 40.54578,
+  "lng": -74.12834
+ }
+]

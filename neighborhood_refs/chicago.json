@@ -1,0 +1,197 @@
+[
+ {
+  "name": "Loop",
+  "lat": 41.88161,
+  "lng": -87.62946
+ },
+ {
+  "name": "River North",
+  "lat": 41.89223,
+  "lng": -87.63141
+ },
+ {
+  "name": "West Loop",
+  "lat": 41.88219,
+  "lng": -87.65306
+ },
+ {
+  "name": "Fulton Market",
+  "lat": 41.88686,
+  "lng": -87.64811
+ },
+ {
+  "name": "South Loop",
+  "lat": 41.86579,
+  "lng": -87.62576
+ },
+ {
+  "name": "Printers Row",
+  "lat": 41.87342,
+  "lng": -87.62943
+ },
+ {
+  "name": "Gold Coast",
+  "lat": 41.90486,
+  "lng": -87.62871
+ },
+ {
+  "name": "Streeterville",
+  "lat": 41.89422,
+  "lng": -87.6203
+ },
+ {
+  "name": "Lincoln Park",
+  "lat": 41.9217,
+  "lng": -87.64783
+ },
+ {
+  "name": "Lakeview",
+  "lat": 41.93269,
+  "lng": -87.66804
+ },
+ {
+  "name": "Wrigleyville",
+  "lat": 41.94702,
+  "lng": -87.65648
+ },
+ {
+  "name": "Boystown",
+  "lat": 41.94388,
+  "lng": -87.64928
+ },
+ {
+  "name": "Uptown",
+  "lat": 41.96663,
+  "lng": -87.65555
+ },
+ {
+  "name": "Andersonville",
+  "lat": 41.97986,
+  "lng": -87.66828
+ },
+ {
+  "name": "Rogers Park",
+  "lat": 41.99957,
+  "lng": -87.67185
+ },
+ {
+  "name": "Edgewater",
+  "lat": 41.98336,
+  "lng": -87.66396
+ },
+ {
+  "name": "North Center",
+  "lat": 41.95418,
+  "lng": -87.67909
+ },
+ {
+  "name": "Roscoe Village",
+  "lat": 41.94323,
+  "lng": -87.67844
+ },
+ {
+  "name": "Lincoln Square",
+  "lat": 41.96859,
+  "lng": -87.68851
+ },
+ {
+  "name": "Wicker Park",
+  "lat": 41.9115,
+  "lng": -87.67747
+ },
+ {
+  "name": "Bucktown",
+  "lat": 41.91777,
+  "lng": -87.67762
+ },
+ {
+  "name": "Logan Square",
+  "lat": 41.92837,
+  "lng": -87.70676
+ },
+ {
+  "name": "Humboldt Park",
+  "lat": 41.90279,
+  "lng": -87.72091
+ },
+ {
+  "name": "West Town",
+  "lat": 41.90142,
+  "lng": -87.68617
+ },
+ {
+  "name": "Noble Square",
+  "lat": 41.89617,
+  "lng": -87.66237
+ },
+ {
+  "name": "East Village",
+  "lat": 41.8985,
+  "lng": -87.67224
+ },
+ {
+  "name": "Pilsen",
+  "lat": 41.85704,
+  "lng": -87.66188
+ },
+ {
+  "name": "Near West Side",
+  "lat": 41.88007,
+  "lng": -87.66676
+ },
+ {
+  "name": "Chinatown",
+  "lat": 41.85166,
+  "lng": -87.63314
+ },
+ {
+  "name": "Bridgeport",
+  "lat": 41.83531,
+  "lng": -87.6462
+ },
+ {
+  "name": "McKinley Park",
+  "lat": 41.8317,
+  "lng": -87.67366
+ },
+ {
+  "name": "Bronzeville",
+  "lat": 41.82385,
+  "lng": -87.61698
+ },
+ {
+  "name": "Hyde Park",
+  "lat": 41.79445,
+  "lng": -87.59392
+ },
+ {
+  "name": "Woodlawn",
+  "lat": 41.77948,
+  "lng": -87.59949
+ },
+ {
+  "name": "Washington Park",
+  "lat": 41.79253,
+  "lng": -87.61811
+ },
+ {
+  "name": "South Shore",
+  "lat": 41.75873,
+  "lng": -87.57528
+ },
+ {
+  "name": "Austin",
+  "lat": 41.88803,
+  "lng": -87.76486
+ },
+ {
+  "name": "Englewood",
+  "lat": 41.77976,
+  "lng": -87.64588
+ },
+ {
+  "name": "Garfield Park",
+  "lat": 41.88133,
+  "lng": -87.71835
+ }
+]

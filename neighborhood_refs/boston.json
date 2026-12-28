@@ -1,0 +1,172 @@
+[
+ {
+  "name": "Back Bay",
+  "lat": 42.35071,
+  "lng": -71.07973
+ },
+ {
+  "name": "Fenway",
+  "lat": 42.34519,
+  "lng": -71.1046
+ },
+ {
+  "name": "South End",
+  "lat": 42.34283,
+  "lng": -71.07378
+ },
+ {
+  "name": "Leather District",
+  "lat": 42.35113,
+  "lng": -71.05739
+ },
+ {
+  "name": "Financial District",
+  "lat": 42.35241,
+  "lng": -71.05639
+ },
+ {
+  "name": "North End",
+  "lat": 42.3651,
+  "lng": -71.0545
+ },
+ {
+  "name": "West End",
+  "lat": 42.36392,
+  "lng": -71.0639
+ },
+ {
+  "name": "Beacon Hill",
+  "lat": 42.35871,
+  "lng": -71.06783
+ },
+ {
+  "name": "Charlestown",
+  "lat": 42.37787,
+  "lng": -71.062
+ },
+ {
+  "name": "East Boston",
+  "lat": 42.3751,
+  "lng": -71.03922
+ },
+ {
+  "name": "Jamaica Plain",
+  "lat": 42.3116,
+  "lng": -71.11438
+ },
+ {
+  "name": "Roslindale",
+  "lat": 42.29121,
+  "lng": -71.1245
+ },
+ {
+  "name": "West Roxbury",
+  "lat": 42.28138,
+  "lng": -71.16014
+ },
+ {
+  "name": "Mattapan",
+  "lat": 42.29463,
+  "lng": -71.09173
+ },
+ {
+  "name": "Dorchester",
+  "lat": 42.29732,
+  "lng": -71.0745
+ },
+ {
+  "name": "South Boston",
+  "lat": 42.33343,
+  "lng": -71.04949
+ },
+ {
+  "name": "Allston",
+  "lat": 42.35301,
+  "lng": -71.13212
+ },
+ {
+  "name": "Brighton",
+  "lat": 42.34916,
+  "lng": -71.15339
+ },
+ {
+  "name": "Seaport",
+  "lat": 42.34627,
+  "lng": -71.04216
+ },
+ {
+  "name": "Fort Point",
+  "lat": 42.35095,
+  "lng": -71.05182
+ },
+ {
+  "name": "Shawmut",
+  "lat": 42.29312,
+  "lng": -71.06581
+ },
+ {
+  "name": "Mission Hill",
+  "lat": 42.33327,
+  "lng": -71.10203
+ },
+ {
+  "name": "Longwood",
+  "lat": 42.33889,
+  "lng": -71.10721
+ },
+ {
+  "name": "Kendall Square",
+  "lat": 42.36261,
+  "lng": -71.08761
+ },
+ {
+  "name": "Central Square",
+  "lat": 42.36551,
+  "lng": -71.104
+ },
+ {
+  "name": "Harvard Square",
+  "lat": 42.37347,
+  "lng": -71.11894
+ },
+ {
+  "name": "Porter Square",
+  "lat": 42.38825,
+  "lng": -71.11915
+ },
+ {
+  "name": "North Cambridge",
+  "lat": 42.39587,
+  "lng": -71.13563
+ },
+ {
+  "name": "East Cambridge",
+  "lat": 42.37105,
+  "lng": -71.07987
+ },
+ {
+  "name": "Inman Square",
+  "lat": 42.37365,
+  "lng": -71.10063
+ },
+ {
+  "name": "Union Square",
+  "lat": 42.37699,
+  "lng": -71.09394
+ },
+ {
+  "name": "Davis Square",
+  "lat": 42.39636,
+  "lng": -71.12223
+ },
+ {
+  "name": "Teele Square",
+  "lat": 42.4031,
+  "lng": -71.12699
+ },
+ {
+  "name": "Coolidge Corner",
+  "lat": 42.34216,
+  "lng": -71.1213
+ }
+]
