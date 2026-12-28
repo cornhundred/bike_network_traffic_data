@@ -1,0 +1,13 @@
+{
+  "city": "boston",
+  "snapshots": [
+    {
+      "month": "2026-12",
+      "file": "2026-12.parquet",
+      "rows": 11486,
+      "bytes": 1828090,
+      "source": "osm-file:boston_metro.osm.pbf"
+    }
+  ],
+  "latest": "2026-12"
+}
