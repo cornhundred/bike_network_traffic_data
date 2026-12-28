@@ -1,0 +1,96 @@
+{
+  "schema_version": 2,
+  "city": "boston",
+  "year": 2017,
+  "month": 2,
+  "generated_at": "2026-12-28T23:06:22+00:00",
+  "compression": "zstd",
+  "files": {
+    "routes.parquet": {
+      "rows": 1292,
+      "bytes": 53251
+    },
+    "rides.parquet": {
+      "rows": 16806,
+      "bytes": 168628
+    },
+    "edges.parquet": {
+      "rows": 4926,
+      "bytes": 201596
+    },
+    "hotspots.parquet": {
+      "rows": 4540,
+      "bytes": 79863
+    },
+    "streets.parquet": {
+      "rows": 2876,
+      "bytes": 302349
+    },
+    "stations.parquet": {
+      "rows": 50,
+      "bytes": 3479
+    },
+    "candidates.parquet": {
+      "bytes": 6105,
+      "rows": 12
+    }
+  },
+  "n_routes": 1292,
+  "n_rides": 16806,
+  "t0": 1485907200,
+  "hours": 672,
+  "stations": [
+    "359 Broadway - Broadway at Fayette Street",
+    "8D OPS 03",
+    "Alewife MBTA at Steel Place",
+    "Alewife Station at Russell Field",
+    "Ames St at Main St",
+    "Binney St / Sixth St",
+    "Brian P. Murphy Staircase at Child Street",
+    "Cambridge Main Library at Broadway / Trowbridge St",
+    "Cambridge St - at Columbia St / Webster Ave",
+    "CambridgeSide Galleria - CambridgeSide PL at Land Blvd",
+    "Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St",
+    "Central Square at Mass Ave / Essex St",
+    "Chinatown Gate Plaza",
+    "Congress St at North St",
+    "Copley Square - Dartmouth St at Boylston St",
+    "Dana Park",
+    "Danehy Park",
+    "EF - North Point Park",
+    "Harvard Kennedy School at Bennett St / Eliot St",
+    "Harvard Law School at Mass Ave / Jarvis St",
+    "Harvard Square at Brattle St / Eliot St",
+    "Harvard Square at Mass Ave/ Dunster",
+    "Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St",
+    "Harvard University Gund Hall at Quincy St / Kirkland S",
+    "Harvard University Housing - 115 Putnam Ave at Peabody Terrace",
+    "Harvard University Radcliffe Quadrangle at Shepard St / Garden St",
+    "Harvard University River Houses at DeWolfe St / Cowperthwaite St",
+    "Inman Square at Vellucci Plaza / Hampshire St",
+    "Kendall Street",
+    "Kendall T",
+    "Lafayette Square at Mass Ave / Main St / Columbia St",
+    "Lechmere Station at Cambridge St / First St",
+    "Lesley University",
+    "Linear Park - Mass. Ave. at Cameron Ave. ",
+    "Lower Cambridgeport at Magazine St/Riverside Rd",
+    "MIT Pacific St at Purrington St",
+    "MIT Stata Center at Vassar St / Main St",
+    "MIT Vassar St",
+    "MIT at Mass Ave / Amherst St",
+    "Mt Auburn",
+    "One Broadway / Kendall Sq at Main St / 3rd St",
+    "One Kendall Square at Hampshire St / Portland St",
+    "Porter Square Station",
+    "Rindge Avenue - O'Neill Library",
+    "Rowes Wharf at Atlantic Ave",
+    "Sidney Research Campus/ Erie Street at Waverly",
+    "South Station - 700 Atlantic Ave",
+    "Surface Rd at India St",
+    "Third at Binney",
+    "University Park"
+  ],
+  "route_row_group_size": 5000,
+  "day_aligned_row_groups": true
+}
