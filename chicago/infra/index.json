@@ -1,0 +1,13 @@
+{
+  "city": "chicago",
+  "snapshots": [
+    {
+      "month": "2026-12",
+      "file": "2026-12.parquet",
+      "rows": 11227,
+      "bytes": 1096573,
+      "source": "overpass:-87.80,41.64,-87.52,42.02"
+    }
+  ],
+  "latest": "2026-12"
+}
