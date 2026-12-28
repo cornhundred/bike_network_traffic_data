@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "city": "boston",
+  "year": 2016,
+  "month": 2,
+  "generated_at": "2026-12-28T22:57:03+00:00",
+  "compression": "zstd",
+  "files": {
+    "routes.parquet": {
+      "rows": 1026,
+      "bytes": 45591
+    },
+    "rides.parquet": {
+      "rows": 14257,
+      "bytes": 149046
+    },
+    "edges.parquet": {
+      "rows": 4499,
+      "bytes": 172933
+    },
+    "hotspots.parquet": {
+      "rows": 4167,
+      "bytes": 73303
+    },
+    "streets.parquet": {
+      "rows": 2185,
+      "bytes": 257908
+    },
+    "stations.parquet": {
+      "rows": 43,
+      "bytes": 3237
+    },
+    "candidates.parquet": {
+      "bytes": 6923,
+      "rows": 11
+    }
+  },
+  "n_routes": 1026,
+  "n_rides": 14257,
+  "t0": 1454284800,
+  "hours": 696,
+  "stations": [
+    "18 Dorrance Warehouse",
+    "359 Broadway - Broadway at Fayette Street",
+    "Alewife Station at Russell Field",
+    "Ames St at Main St",
+    "B.U. Central - 725 Comm. Ave.",
+    "Binney St / Sixth St",
+    "Cambridge Main Library at Broadway / Trowbridge St",
+    "Cambridge St - at Columbia St / Webster Ave",
+    "CambridgeSide Galleria - CambridgeSide PL at Land Blvd",
+    "Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St",
+    "Central Square at Mass Ave / Essex St",
+    "Christian Science Plaza",
+    "Danehy Park",
+    "EF - North Point Park",
+    "Harvard Kennedy School at Bennett St / Eliot St",
+    "Harvard Law School at Mass Ave / Jarvis St",
+    "Harvard Real Estate - Brighton Mills - 370 Western Ave",
+    "Harvard Square at Brattle St / Eliot St",
+    "Harvard Square at Mass Ave/ Dunster",
+    "Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St",
+    "Harvard University Gund Hall at Quincy St / Kirkland S",
+    "Harvard University Housing - 115 Putnam Ave at Peabody Terrace",
+    "Harvard University Radcliffe Quadrangle at Shepard St / Garden St",
+    "Harvard University River Houses at DeWolfe St / Cowperthwaite St",
+    "Inman Square at Vellucci Plaza / Hampshire St",
+    "Innovation Lab - 125 Western Ave. at Batten Way",
+    "Kendall Street",
+    "Lafayette Square at Mass Ave / Main St / Columbia St",
+    "Lechmere Station at Cambridge St / First St",
+    "Lesley University",
+    "Linear Park - Mass. Ave. at Cameron Ave. ",
+    "Lower Cambridgeport at Magazine St/Riverside Rd",
+    "MIT Pacific St at Purrington St",
+    "MIT Stata Center at Vassar St / Main St",
+    "MIT Vassar St",
+    "MIT at Mass Ave / Amherst St",
+    "Mt Auburn",
+    "One Broadway / Kendall Sq at Main St / 3rd St",
+    "One Kendall Square at Hampshire St / Portland St",
+    "Porter Square Station",
+    "Rindge Avenue - O'Neill Library",
+    "Union Square - Brighton Ave. at Cambridge St.",
+    "University Park"
+  ],
+  "route_row_group_size": 5000,
+  "day_aligned_row_groups": true
+}
