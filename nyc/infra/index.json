@@ -1,0 +1,13 @@
+{
+  "city": "nyc",
+  "snapshots": [
+    {
+      "month": "2026-12",
+      "file": "2026-12.parquet",
+      "rows": 12830,
+      "bytes": 1434668,
+      "source": "overpass:-74.05,40.55,-73.85,40.89"
+    }
+  ],
+  "latest": "2026-12"
+}
